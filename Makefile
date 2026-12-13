@@ -7,6 +7,7 @@ demo:
 	python3 scripts/run_demo.py
 
 test: validate demo
+	python3 examples/svg-storytelling/check.py
 	python3 -m json.tool ecosystem.json >/dev/null
 	python3 -m json.tool sources.lock.json >/dev/null
 	@for file in tests/*.json; do python3 -m json.tool "$$file" >/dev/null; done

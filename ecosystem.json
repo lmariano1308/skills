@@ -74,6 +74,7 @@
       "area": "motion",
       "capabilities": ["motion-budget-selection", "scroll-choreography", "reduced-motion", "frame-budget"],
       "evidence": [
+        {"project": "personal portfolio", "date": "2026-12-13", "ref": "docs/svg-storytelling.md", "result": "Corrected the initial jump when opening a mobile deep link into the sequence."},
         {"project": "brandt-landing (client landing, authorized public case)", "date": "2026-10-05", "ref": "3d8f410", "result": "GSAP reveal scoped by gsap.matchMedia in src/hooks/useSectionReveal.ts, shipped with an end-to-end Playwright suite"},
         {"project": "lucasmariano-site (private portfolio)", "date": "2026-11-11", "ref": "c07fabf", "result": "shared motion runtime in src/motion/runtime.ts and route transition hook, used by the redesigned home"}
       ]
@@ -84,6 +85,7 @@
       "area": "design",
       "capabilities": ["direction-board", "reference-extraction", "brand-package", "measured-palette"],
       "evidence": [
+        {"project": "personal portfolio", "date": "2026-12-13", "ref": "docs/svg-storytelling.md", "result": "Workshop and laboratory SVG illustrations organized the story around a central table and five stations."},
         {"project": "ryve-landing (private Vite + React landing)", "date": "2026-11-06", "ref": "docs/qa/AVALIACAO-MARCA.md", "result": "twelve measured defects with file:line and one chosen identity territory, documented before migration"},
         {"project": "lucasmariano-site (private portfolio)", "date": "2026-11-11", "ref": "c07fabf", "result": "redesign delivered as a chosen direction with brand artifacts and theme tokens in one commit"}
       ]
@@ -114,6 +116,7 @@
       "area": "visual-qa",
       "capabilities": ["measured-visual-checks", "contrast-audit", "both-themes", "evidence-packaging"],
       "evidence": [
+        {"project": "personal portfolio", "date": "2026-12-13", "ref": "docs/svg-storytelling.md", "result": "A passing build missed cables ending in empty space. The paths were extended under the devices and the full sequence order was confirmed at 390×844 and 1440×900."},
         {"project": "oficina-sistema (private Go product)", "date": "2026-10-26", "ref": "eb6b0f5", "result": "scripts/qa-visual-conta-giros.py measures overflow, WCAG contrast, touch targets and console errors at 1440 and 390, both themes"},
         {"project": "ryve-landing (private Vite + React landing)", "date": "2026-11-06", "ref": "docs/qa/AVALIACAO-MARCA.md at HEAD 9df24b8", "result": "measured pass: real build, page served locally, headless capture at 1440 and 390, DOM measurement, twelve defects each with file:line"}
       ]

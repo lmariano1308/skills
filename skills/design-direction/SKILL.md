@@ -9,6 +9,10 @@ compatibility: "A way to serve a page locally and an engine to look at it; vecto
 
 A direction is a decision, not a collection. Produce the smallest artifact that lets the decision be made by looking, then execute only the chosen one.
 
+## Stage contract
+
+Map each story beat to a visible change and a readable static equivalent. Agree on the [SVG stage and artwork](references/svg-stage.md) before specialists work in parallel. Review the assembled still at both layout extremes before adding motion.
+
 ## Board first
 
 1. Read what already exists: current site, tokens, brand files, previous rejections. A new direction that ignores the existing system creates two identities.

@@ -4,6 +4,20 @@ Portable engineering skills for AI coding agents. Six of them are the portfolio 
 
 **Resumo PT-BR:** skills portáteis para agentes de código — investigar, front-end, motion, direção de design, back-end e QA visual. Nenhuma skill exige ferramenta, framework ou harness específico; cada uma descreve a capacidade de que precisa e usa o que o projeto já tem.
 
+## SVG storytelling
+
+Open the [offline visual demo](examples/svg-storytelling/index.html) locally. Press **Play**, watch the scanner reject the incomplete ticket, then check that the rollers send the same ticket back for repair. Drag the progress slider backward to replay **Rejected** and **Return**. Scrolling takes over from the current position.
+
+Run the [structural check](examples/svg-storytelling/check.py) from the repository root.
+
+```sh
+python3 examples/svg-storytelling/check.py
+```
+
+The check runs without a browser. Inspect ticket rejection and return, scroll position and keyboard focus in the rendered page separately.
+
+The [guide and portfolio case](docs/svg-storytelling.md) connects story beats, SVG geometry and interaction checks. See the [optional implementation adapter](adapters/astra-gsap.md) for a concrete recipe. The [rounding workflow demo](docs/workflow-demo.md) runs independently.
+
 ## The six
 
 | Skill | Area | What it decides |

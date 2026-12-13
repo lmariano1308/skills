@@ -4,6 +4,14 @@ One short case, run end to end, offline, with no credential and no network. It e
 
 The case: an invoice splits R$ 100,00 into three installments and charges R$ 99,99 in total. The defect is confirmed by a failing test, so the request is a `bugfix`, not an open investigation.
 
+## Separate SVG example
+
+The [offline SVG example](../examples/svg-storytelling/index.html) illustrates how `design-direction`, `motion` and `visual-qa` fit together. Its [structural check](../examples/svg-storytelling/check.py) uses the standard library without browser rendering, network access, credentials, a database or agent delegation. The [case study](svg-storytelling.md) records observations from a separate portfolio project.
+
+The miniature lets scrolling take over after a manual seek. In the portfolio case, a manual station selection holds until the visitor explicitly resumes automatic playback.
+
+The rounding workflow below runs neither the SVG example nor its checker. Its preview checks use static markup and styles. They do not exercise SVG assembly, scroll choreography, lazy loading, resizing, manual selection or keyboard focus.
+
 ## Run it
 
 ```sh

@@ -40,6 +40,10 @@ Copy-ready examples, including the runtime-scoped version: [scroll-choreography.
 - **Sticky horizontal**: a tall section, a `sticky` viewport-height child, and a track translated by scroll progress. Provide a vertical stack below the breakpoint and when motion is reduced. Keyboard users must still reach every card.
 - **Progress-linked UI**: header density, progress rail, section index. Drive them from one scroll listener, not from five.
 
+## SVG storytelling
+
+Derive the automatic beat from reversible scroll progress. Resolve any manual override before rendering artwork, caption and selection together. Define [scroll and manual control](references/svg-progress.md) for direct entry, resize and reverse travel.
+
 ## Measure
 
 1. Record the frame budget before optimizing: a sequence with more than a few dozen animated nodes needs a smoke run, not an opinion.

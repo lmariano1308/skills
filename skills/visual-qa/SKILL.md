@@ -34,6 +34,10 @@ The checks are described in platform terms: a rendered document, its computed st
 | Both themes | every check runs in light and dark | The second theme is the one that ships broken |
 | Focus | visible ring on the first three tabbable elements | Keyboard users are users |
 
+## SVG sequence checks
+
+Compare the rendered sequence with the approved beat order. Follow the [SVG inspection checklist](references/svg-inspection.md) for cable coverage, navigation and focus. Report structural checks and observed browser behavior separately.
+
 ## Execution
 
 1. Serve the page, verify `200` on every route in scope.
